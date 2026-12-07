@@ -25,3 +25,7 @@ A DOM smoke test evaluated the compiled assets served by the real ASGI applicati
 On 2026-12-08 Asia/Shanghai, the documented verification command passed all seven scenarios in 3.44 seconds on Python 3.13.16 and pytest 9.2.0. The run emitted one Starlette TestClient warning. A6 took 0.470 s with the overlapping list and 0.298 s on repeat. The measured path was local ASGI.
 
 The documented scale-data command was run separately. SQLite contained exactly 100,000 generated East certificates and one West demo certificate, with zero foreign-key violations. The default demo database was unaffected.
+
+## Public-delivery recheck
+
+The documented verification command passed all seven scenarios in 3.21 seconds. A6 took 0.390 s with an overlapping list request and 0.276 s on repeat. The run emitted one Starlette TestClient warning. The measured path was local ASGI. End-to-end browser and HTTP download verification remains open.
