@@ -19,3 +19,9 @@ Runtime reported one Starlette TestClient deprecation warning for its current ht
 The documented startup script installed dependencies, ran the TypeScript and Vite production build, and started Uvicorn on port 8194 using a separate smoke-test database. Independent HTTP connections to the loopback port timed out in the verification environment. The locally launched headless browser also exited during startup.
 
 A DOM smoke test evaluated the compiled assets served by the real ASGI application. It passed administrator switching, issuance outcomes, learner filtering, certificate detail, confirmed revocation, filtered CSV download, audit display, empty results, and an injected API error. This verified UI behavior through a DOM harness. Interactive browser rendering and visual layout remain unverified.
+
+## Final delivery recheck
+
+On 2026-12-08 Asia/Shanghai, the documented verification command passed all seven scenarios in 3.44 seconds on Python 3.13.16 and pytest 9.2.0. The run emitted one Starlette TestClient warning. A6 took 0.470 s with the overlapping list and 0.298 s on repeat. The measured path was local ASGI.
+
+The documented scale-data command was run separately. SQLite contained exactly 100,000 generated East certificates and one West demo certificate, with zero foreign-key violations. The default demo database was unaffected.

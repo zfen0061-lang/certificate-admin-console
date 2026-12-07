@@ -60,6 +60,10 @@ On macOS or Linux, use `.venv/bin/python -m scripts.generate_100k scale.sqlite3`
 - UTC timestamps are stored as ISO 8601 text. The tenant-local date, derived through `zoneinfo`, is indexed and used for date ordering. List and export use the same allowed sort fields and certificate ID as the stable second key. CSV uses 1,000-row batches on a separate connection under WAL.
 - SQLite serializes writes. Audit history in the UI shows the latest 100 events for the selected tenant. Name and serial substring searches can scan the tenant's rows. Export timings in the evidence are local measurements.
 
+## Known limitations
+
+The production build and startup were exercised locally. The compiled UI completed a DOM smoke test against the real ASGI application. Interactive browser rendering and end-to-end HTTP download have yet to be verified. The performance numbers measure local ASGI export. SQLite serializes writers, and the demo actor selector uses the assessment's header-based identity.
+
 ## Submission evidence
 
-See [verification](ai/verification.md), [session index](ai/session-index.csv), [decision log](ai/decision-log.md), and [completeness declaration](ai/completeness.md). The candidate owns `written-answers.md` and the final submission.
+See [verification](ai/verification.md), [session index](ai/session-index.csv), [decision log](ai/decision-log.md), and [completeness declaration](ai/completeness.md). The candidate authored the independent responses in `written-answers.md`. The review package records the browser and AI export limitations.
