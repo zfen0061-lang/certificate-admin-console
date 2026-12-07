@@ -12,9 +12,10 @@ The candidate supplied a [Codex conversation share link](https://chatgpt.com/s/c
 
 ChatGPT was used for assessment interpretation, technical planning, development-prompt preparation, and project-delivery review.
 
-The manually compiled review record is stored in [chatgpt-assessment.md](sessions/chatgpt-assessment.md). It includes a share link supplied by the candidate as a supplementary viewing route. It covers relevant user-visible exchanges from one ChatGPT conversation and paraphrases some turns. It is a review record with limited coverage. Exact timestamps, the model identifier, and the platform session ID are unavailable in the copy. The session index uses a repository-local label and leaves those metadata fields blank. Separate ChatGPT conversations, if used for the assessment, require their own evidence.
+The [chronological transcript](sessions/chatgpt-shared-transcript.md) captures all 20 message turns from the candidate-supplied [ChatGPT share](https://chatgpt.com/share/6b170161-1004-83ec-a6f1-1527354a03f2). User messages use the shared text. Assistant messages use the text or Markdown fallback distributed with the shared page. It covers this shared conversation, with narrow privacy redactions and attachment labels where applicable. Exact per-message timestamps and model identifiers were unavailable in the shared copy and are left blank in the index. The [earlier review notes](sessions/chatgpt-assessment.md) are provided for context.
 
-The candidate requested an official OpenAI account data export and received confirmation that processing had started. No download notification or ZIP had been received when this declaration was refreshed. When available, the relevant native conversation data may be added as supplementary evidence. If the relevant export stays unavailable, a complete chronological transcript can supplement the current ChatGPT review record.
+The candidate requested an official OpenAI account data export and received confirmation that processing had started. No download notification or ZIP had arrived at this submission snapshot. The current repository includes the chronological ChatGPT transcript, both share links, and the local Codex activity record. The relevant native conversation data can be supplied as supplementary evidence when the official export becomes available.
+
 
 ## Independent written section
 
